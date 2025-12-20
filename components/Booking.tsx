@@ -27,7 +27,7 @@ export default function Booking() {
     }
   }, [searchParams]);
 
-  const handleStripeCheckout = async (offering: typeof siteConfig.classesSection.offerings[0]) => {
+  const handleStripeCheckout = async (offering: typeof siteConfig.classesSection.offerings[number]) => {
     setIsLoading(true);
     setError(null);
 
